@@ -1,0 +1,70 @@
+{
+  "format": "cineweave.1",
+  "name": "一秒的光",
+  "size": [
+    960,
+    540
+  ],
+  "fps": 24,
+  "grain": 1.05,
+  "bg": "#f0ebdb",
+  "fg": "#28241b",
+  "assets": {},
+  "shots": [
+    {
+      "frames": 72,
+      "paper": true,
+      "text": [
+        {
+          "value": "一秒的光",
+          "at": [
+            0.5,
+            0.48
+          ],
+          "size": 0.168,
+          "spacing": 0.021,
+          "font": "serif",
+          "anim": "track",
+          "anim_frames": 21
+        },
+        {
+          "value": "THE   LIGHT   BETWEEN   FRAMES",
+          "at": [
+            0.5,
+            0.657
+          ],
+          "size": 0.029,
+          "spacing": 0.003,
+          "font": "mono",
+          "color": "#ad4525",
+          "anim": "wipe",
+          "start": 19,
+          "anim_frames": 15
+        },
+        {
+          "value": "01   —   24",
+          "at": [
+            0.5,
+            0.235
+          ],
+          "size": 0.034,
+          "font": "mono",
+          "color": "#ad4525",
+          "anim": "fade",
+          "anim_frames": 10
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "mood": "glass",
+    "target_lufs": -16,
+    "events": [
+      {
+        "time": 0.824,
+        "kind": "click",
+        "gain": 0.54
+      }
+    ]
+  }
+}

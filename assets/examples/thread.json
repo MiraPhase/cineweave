@@ -1,0 +1,32 @@
+{
+  "format": "cineweave.plate.1",
+  "kind": "filament",
+  "size": [
+    960,
+    540
+  ],
+  "frames": 120,
+  "fps": 24,
+  "seed": 4823,
+  "variant": 6,
+  "lines": 228,
+  "speed": 1.54,
+  "fg": "#57CBE9",
+  "accent": "#FFECC9",
+  "bg": "#06111E",
+  "unravel": 0.2,
+  "settle": 0.775,
+  "swirl": 0.76,
+  "target": [
+    {
+      "value": "浮光",
+      "size": 0.306,
+      "font": "serif",
+      "at": [
+        0.5,
+        0.49
+      ],
+      "spacing": 0.053
+    }
+  ]
+}

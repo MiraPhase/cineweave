@@ -1,0 +1,17 @@
+{
+  "format": "cineweave.plate.1",
+  "kind": "strip",
+  "mode": "signature",
+  "size": [
+    960,
+    540
+  ],
+  "fps": 30,
+  "frames": 90,
+  "words": [
+    "映序",
+    "Cineweave"
+  ],
+  "bg": "#09090c",
+  "accent": "#ff6532"
+}

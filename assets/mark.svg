@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="512" height="512" role="img" aria-label="Cineweave">
+  <rect width="128" height="128" rx="29" fill="#0B0B10"/>
+  <g transform="translate(64 64) skewX(-13)" fill="none" stroke-linecap="round" stroke-width="10" stroke="#FF652F">
+    <path d="M-39 -10V9 M-19.5 -32V31 M0 -20V20 M19.5 -26V29 M39 -8V12"/>
+  </g>
+</svg>

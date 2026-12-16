@@ -1,0 +1,5 @@
+numpy>=1.24
+scipy>=1.10
+Pillow>=10
+opencv-python-headless>=4.9
+# Optional, only for the needle plate and a 3D opener: moderngl>=5.10

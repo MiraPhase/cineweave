@@ -1,0 +1,44 @@
+{
+  "format": "cineweave.1",
+  "name": "浮光",
+  "size": [
+    960,
+    540
+  ],
+  "fps": 24,
+  "seed": 4145,
+  "grain": 0.46,
+  "assets": {
+    "intro": {
+      "recipe": "thread.json",
+      "origin": "Cineweave",
+      "rights": "Original procedural animation"
+    }
+  },
+  "shots": [
+    {
+      "asset": "intro",
+      "frames": 120,
+      "fade_in": 7,
+      "note": "光丝沿自身轨迹落成笔画。"
+    }
+  ],
+  "audio": {
+    "mood": "glass",
+    "bed_db": -6,
+    "target_lufs": -17,
+    "events": [
+      {
+        "kind": "whoosh",
+        "time": 1.74,
+        "gain": 0.36,
+        "pan": 0.3
+      },
+      {
+        "kind": "bell",
+        "time": 3.1,
+        "gain": 0.69
+      }
+    ]
+  }
+}

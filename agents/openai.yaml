@@ -1,0 +1,9 @@
+interface:
+  display_name: "映序 · Cineweave"
+  short_description: "从参考片学节奏与运镜，或独立导演混剪、广告和有声短片"
+  icon_small: "./assets/mark.svg"
+  icon_large: "./assets/mark.svg"
+  brand_color: "#FF652F"
+  default_prompt: "用 $cineweave 把这组素材剪成一支短片，自主设计节奏、画面和声音，交付成片与可复剪时间线。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,26 @@
+{
+  "format": "cineweave.plate.1",
+  "kind": "ink",
+  "size": [
+    960,
+    540
+  ],
+  "fps": 24,
+  "frames": 80,
+  "grain": 0.84,
+  "pattern": "ribbon",
+  "count": 20000,
+  "settle": 0.74,
+  "target": [
+    {
+      "value": "纸上生风",
+      "at": [
+        0.5,
+        0.51
+      ],
+      "size": 0.203,
+      "font": "serif",
+      "spacing": 0.018
+    }
+  ]
+}
